@@ -14,7 +14,7 @@
     "request",
     "session"
   ],
-  "latest": "v0.2.1",
+  "latest": "v0.2.2",
   "versions": {
     "v0.1.0": {
       "url": "https://github.com/conkiubebong/tigr-curl/releases/download/v0.1.0/tigr-curl-v0.1.0.zip",
@@ -50,6 +50,12 @@
       "url": "https://github.com/conkiubebong/tigr_curl/releases/download/v0.2.1/tigr_curl-v0.2.1.zip",
       "sha256": "03fd17a078dd1a50732fba4f8b41dc7d1ece1fec6fbb1c8898650e97fa7be85f",
       "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.2.2": {
+      "url": "https://github.com/conkiubebong/tigr_curl/releases/download/v0.2.2/tigr_curl-v0.2.2.zip",
+      "sha256": "c7f2bac471d1070e170b79c4d80fa283c0ad94eca393df0e77e300f2d26a6312",
+      "date": "2026-12-24",
       "dependencies": {}
     }
   },
